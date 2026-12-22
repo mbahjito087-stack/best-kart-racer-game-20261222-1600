@@ -1,0 +1,35 @@
+/* Senja Sprint GP — page chrome around the canvas. The game itself is all canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #160b26; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #5b2350 0%, rgba(91,35,80,0) 60%),
+    linear-gradient(180deg, #1d0f33 0%, #160b26 70%);
+}
+#stage { width: min(1280px, 100vw); padding: 10px 10px 6px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px rgba(255,176,102,.35);
+  background: #2a1450;
+  cursor: pointer;
+}
+#bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 8px 4px 2px;
+  color: #f3d9c8;
+  font-size: 14px;
+  letter-spacing: .02em;
+}
+#bar b { color: #ffb066; }
